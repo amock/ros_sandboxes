@@ -14,14 +14,14 @@ if the host has one.
 ```bash
 git clone <this repo> ~/ros_sandboxes
 cd ~/ros_sandboxes
-distrobox assemble create -n humble    # or leave out -n to create all boxes
-distrobox enter humble                 # the first start installs packages; takes a while
+distrobox assemble create -n jazzy     # or leave out -n to create all boxes
+distrobox enter jazzy                  # the first start installs packages; takes a while
 ```
 
 Inside the box, load ROS from its `~/.bashrc`, as on a normal Ubuntu system:
 
 ```bash
-echo 'source /opt/ros/humble/setup.bash' >> ~/.bashrc
+echo 'source /opt/ros/jazzy/setup.bash' >> ~/.bashrc
 ```
 
 Each box's home folder is `~/ros_sandboxes/<box>/`. That folder is kept when
