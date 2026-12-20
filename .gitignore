@@ -1,0 +1,8 @@
+# Share only the setup itself. Everything else here is box home folders
+# (~/ros_sandboxes/<box>: shell history, credentials, workspaces) or local data.
+/*
+!/.gitignore
+!/README.md
+!/distrobox.ini
+!/box-profile.sh
+!/create_distrobox_with_gpu.md
